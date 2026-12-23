@@ -22,21 +22,21 @@ body, html {
 
 @keyframes left-scroll {
     from {
-        background-position: 0 0;
+        background-position: 0 bottom;
     }
 
     to {
-        background-position: -1024px 0;
+        background-position: -1024px bottom;
     }
 }
 
 @keyframes right-scroll {
     from {
-        background-position: 0 0;
+        background-position: 0 bottom;
     }
 
     to {
-        background-position: 1024px 0;
+        background-position: 1024px bottom;
     }
 }
 
@@ -53,6 +53,9 @@ body, html {
 
 .heading {
     font-size: 30px;
+}
+
+.blue-outline {
     -webkit-text-stroke: 1px #8c79f5;
 }
 
@@ -65,34 +68,44 @@ body, html {
 /* container */
 .container {
     align-items: stretch;
-    width: 90%;
     margin: 20px;
     padding: 20px;
 }
 
+.mini-container {
+    margin: 5px;
+    padding: 5px;
+}
+
+/* container sizes */
+.fit {
+    width: fit-content;
+}
+
 /* container alignments  */
-.middle {
+.middle-horizontal {
     justify-content: center;
     justify-self: center;
     justify-items: center;
+    text-align: center;
+}
+
+.middle-vertical {
     align-items: center;
     align-self: center;
     align-content: center;
-    text-align: center;
 }
 
 .flex-column {
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
-    height: 100%;
 }
 
 .flex-row {
     display: flex;
     flex-direction: row;
     justify-content: flex-end;
-    width: 100%;
 }
 
 /* container style */
@@ -103,13 +116,30 @@ body, html {
     box-shadow: inset 1px 1px 0 #ffffff, 1px 1px 0 #000000;
 }
 
+.mini-container:hover {
+    filter: brightness(90%);
+}
+
 /* background stuff */
 .background {
     background-image: url("images/background.png");
-    background-size: 1024px 100%;
+    background-size: 1024px auto;
+    background-position: 0 bottom;
     background-repeat: repeat-x;
     background-attachment: fixed;
     position: fixed;
     inset: 0;
     animation: left-scroll 10s linear infinite;
+}
+
+/* overrides */
+.mini-container.blue-outline {
+    -webkit-text-stroke: 0.5px #8c79f5;
+}
+
+.mini-container.retro {
+    background: #a7a7a7;
+    border: 2px solid;
+    border-color: #ffffff #000000 #000000 #ffffff;
+    box-shadow: inset 1px 1px 0 #ffffff, 1px 1px 0 #000000;
 }
