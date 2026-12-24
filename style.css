@@ -132,6 +132,45 @@ body, html {
     animation: left-scroll 10s linear infinite;
 }
 
+.c-background {
+    background-color: #000000;
+    background-image: url("images/c_background.png");
+    background-size: 256px auto;
+    background-repeat: repeat;
+    background-attachment: fixed;
+    position: fixed;
+    inset: 0;
+    animation: right-scroll 5s linear infinite;
+}
+
+/* navigation bar */
+.nav-bar {
+    width: 100%;
+    align-items: flex-start;
+}
+
+.nav-group {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    flex: 0 0 auto;
+}
+
+.nav-group-right {
+    margin-left: auto;
+    align-self: flex-start;
+}
+
+.nav-button-square {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 /* overrides */
 .mini-container.blue-outline {
     -webkit-text-stroke: 0.5px #8c79f5;
