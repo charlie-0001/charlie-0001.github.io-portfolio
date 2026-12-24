@@ -13,9 +13,27 @@ body, html {
     padding: 0;
     width: 100%;
     height: 100%;
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
 }
 
+img { /* make images not blur */
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
+
+html { /* the 2 classes below here make the scroll bar invisible on all browsers */
+    scrollbar-width: none;
+    -ms-overflow-style: none; 
+}
+  
+html::-webkit-scrollbar {
+    display: none;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
 
 /* ------------------------------------------------------------------------------------------------ */
 
@@ -57,6 +75,10 @@ body, html {
 
 .blue-outline {
     -webkit-text-stroke: 1px #8c79f5;
+}
+
+.green-outline {
+    -webkit-text-stroke: 1px #007f04;
 }
 
 /* displays */
@@ -120,9 +142,18 @@ body, html {
     filter: brightness(90%);
 }
 
+.no-margin {
+    margin: 0;
+}
+
+.no-padding {
+    padding: 0;
+}
+
 /* background stuff */
-.background {
-    background-image: url("images/background.png");
+.index-background {
+    background-color: #1d0e3b;
+    background-image: url("images/index_background.png");
     background-size: 1024px auto;
     background-position: 0 bottom;
     background-repeat: repeat-x;
@@ -174,6 +205,10 @@ body, html {
 /* overrides */
 .mini-container.blue-outline {
     -webkit-text-stroke: 0.5px #8c79f5;
+}
+
+.mini-container.green-outline {
+    -webkit-text-stroke: 0.5px #007f04;
 }
 
 .mini-container.retro {
