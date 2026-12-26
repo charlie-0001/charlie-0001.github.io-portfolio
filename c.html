@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang= "en">
+<html lang = "en">
 
 
 <head>
     <meta charset = "UTF-8">
-    <meta name = "viewport" content="width=device-width, initial-scale=1.0">
+    <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
     <title>Charlie's Portfolio</title>
 
     <!-- linking stuff -->
@@ -16,14 +16,15 @@
 
 
 <body class = "c-background">
-    <div class = "flex-column" style = "width: 90%; margin: 20px auto;">
-        <div class = "flex-row" style = "width: 100%; align-items: flex-start; gap: 12px;">
+    <div class = "page-shell">
+        <div class = "flex-row nav-bar" style = "gap: 12px;">
             <!-- left -->
             <div class = "retro container no-margin no-padding nav-group">
-                <div class = "retro silkscreen mini-container"> <a href="luau.html"> Luau </a> </div>
-                <div class = "retro silkscreen mini-container"> <a href="c.html"> C </a> </div>
-                <div class = "retro silkscreen mini-container"> <a href="modelling.html"> Engineering </a> </div>
-                <div class = "retro silkscreen mini-container"> <a href="websites.html"> Websites </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href="index.html"> Home </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "luau.html"> Luau </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "c.html"> C </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "modelling.html"> Engineering </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "websites.html"> Websites </a> </div>
             </div>
 
             <!-- right -->
@@ -36,9 +37,184 @@
 
         <!-- title -->
         <div class = "retro silkscreen middle-horizontal title container green-outline" style = "width: 100%; margin: 0;">
-            <p> 
-                < ☆ • CHARLIE'S PORTFOLIO • ☆ >
+            <p>
+                < ☆ • C-FAMILY PROJECTS • ☆ >
             </p>
+        </div>
+
+        <!-- project row -->
+        <div class = "flex-row" style = "width: 100%; gap: 20px;">
+            <div class = "flex-column" style = "align-items: center; flex: 0 0 auto; justify-content: flex-start;">
+                <div class = "retro silkscreen container heading green-outline no-margin">
+                    <p>
+                        Keyboard Clicks
+                    </p>
+                </div>
+
+                <div class = "retro silkscreen container" style = "width: 100%;">
+                    <p class = "middle-horizontal">
+                        Found in: <a href = "https://github.com/charlie-0001/KeyboardClicks"> this Github repo! </a> 
+                    </p>
+                </div>
+
+                <div class = "retro container no-margin">
+                    <img src = "images/keyboard_clicks_background.ico">
+                </div>
+            </div>
+
+            <div class = "retro silkscreen container no-margin project-card-text">
+                <p>
+                    <span class = "underline"> Goals: </span>
+                </p>
+
+                <ol>
+                    <li> Better my understanding in C / C++ </li>
+                    <li> Learn how to use the miniaudio library </li>
+                    <li> Learn how to use low level windows APIs </li>
+                </ol> <br>
+
+                <p class = "underline">
+                    Challenges:
+                </p>
+
+                <ul>
+                    <li>
+                        The biggest hurdle in the creation of this project was learning how to use the windows system tray API to
+                        make the program interactable. In specific, the ambiguous nature of how windows names variables and 
+                        class / struct attributes makes the code difficult to read and understand, so falling back to a guide for 
+                        help was common throughout the entire project.
+                    </li>
+                    <li>
+                        The second biggest hurdle in this project was learning how to use the miniaudio library to output sounds.
+                        This process was significantly easier to learn and handle as the miniaudio library uses good naming conventions,
+                        is easy to use (simple and intuitive init functions and error catching), and is overall more up to date
+                        than the old windows APIs.
+                    </li>
+                </ul> <br>
+
+                <p class = "underline">
+                    Evaluation:
+                </p>
+
+                <ul>
+                    <li>
+                        The project turned out exactly how I envisioned it to be and more. The idea was originally conceived to make coding 
+                        a more satisfying process by hearing my own set keyboard sounds, but it also expanded into a piece of software
+                        I could use to have a laugh with my friends by adding in silly sound effects.
+                    </li>
+
+                    <li>
+                        I learned a lot from this project and garnered basic experience on how to handle audio output and user input
+                        in a low level fashion. The experience I gained using the miniaudio library would prove to become useful in
+                        later projects, and it also taught me other necessary terminal commands, for example the process of adding
+                        an image to an executable file and statically linking libraries so code could compile on other people's devices.
+                    </li>
+
+                    <li>
+                        Despite the successes present in this project, there are a failures. I still don't fully understand some of the 
+                        Windows API keywords and class / struct attributes such as LCALLBACK, HWND, and LRESULT. For this reason, I can't
+                        fluently use the windows library to create a system tray application immediately, but with some help and use 
+                        of the knowledge I gained from this project it is trivialized.
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+
+        <div class = "flex-row" style = "width: 100%; gap: 20px;">
+            <div class = "retro silkscreen container no-margin project-card-text">
+                <p>
+                    <span class = "underline"> Goals: </span>
+                </p>
+
+                <ol>
+                    <li> Better my understanding in C / C++ </li>
+                    <li> Bolster my knowledge how to implement a multi-file structure into C / C++ projects </li>
+                    <li> Create a window using any library to act as an interface for soundboard usage </li>
+                </ol> <br>
+
+                <p class = "underline">
+                    Challenges:
+                </p>
+
+                <ul>
+                    <li>
+                        The most difficult part of making the soundboard was the multi-file class system I created that required
+                        the extensive use of headers. This resulted in me implementing CMake into the project, which I knew nothing 
+                        of. Guides were used to help me with the overall framework for my CMake file, but CMake is still an area 
+                        of programming I have limited expertise in. Additiaonlly, it was very often that I found myself forgetting certain attributes
+                        in a class or I found myself wanting to add more class functions, but the confusing structure and boilerplate
+                        code I needed to add to get even a simple function working in a class with my setup was a challenge. 
+                    </li>
+
+                    <li>
+                        Another difficult part of creating this soundboard was the use of #include statements, and specifically clashes
+                        between the libraries I imported. Clashes between headers are a problem consistent with C and C++ (although
+                        imports were added in newer C++, I don't have any familiarity with them so I didn't use them) and it was unclear to me when
+                        clashes were occuring. It led to huge wastes of time as I didn't understand what was going on, but eventually I
+                        learned to #define certain keywords and seperate certain files to prevent header clashes.
+                    </li>
+
+                    <li>
+                        Learning how to use Raylib was a difficult process too, although a lot less of a challenge due to my prior
+                        experience handling MonoGame, PyGame, and Roblox Studio. My issues using Raylib don't specifically stem from
+                        not knowing how to use its functions, but rather implementing the code in a correct C++ style way. An example of this
+                        could be my original use of () for the Rectangle constructor when it is proper to use {} instead.
+                    </li>
+                </ul> <br>
+
+                <p class = "underline">
+                    Evaluation:
+                </p>
+
+                <ul>
+                    <li>
+                        This project turned out as I wanted but the underlying code is an area I am quite disappointed in. I feel like
+                        the code and overall structure of the project was poor and I could've used more abstractions within my classes
+                        to make the project more maintainable and easier to expand upon. Part of my disappointment is caused by my decision to
+                        not use the pre-existing RAYGUI library which would make it unnecessary to have so many container classes and functions
+                        for placing containers. When starting the project, I thought creating these by myself would better my understanding as
+                        a programmer, and it did, but at the cost of a worse product. Despite that, it works well and does what I envisioned.
+                    </li>
+
+                    <li>
+                        From this project, my knowledge in using the miniaudio library had expanded and I could now efficiently and fluently
+                        write code using the library to send audio to different output channels on a computer, as well as take in audio from input devices. 
+                        Additionally, this project helped me learn more about how to structure C / C++ projects which can help me be an
+                        organized and efficient programmer in the future.
+                    </li>
+
+                    <li>
+                        In the future I hope to be smarter about how I approach programming problems and the structure of my projects.
+                        RAYGUI was a library I could have used but decided to ignore, and it was an expensive mistake as I used a lot of
+                        time reinventing the wheel when progress on other projects could be made. Some functions, such as the text wrapping
+                        function for the dropdown UI was also a failure point. The function used to make the text wrap is one that I don't understand
+                        greatly, and I had to use external help to figure out how to get it working properly.
+                    </li>
+                </ul>
+            </div>
+
+            <div class = "flex-column" style = "align-items: center; flex: 0 0 auto; justify-content: flex-start;">
+                <div class = "retro silkscreen container heading green-outline no-margin">
+                    <p>
+                        Bee's Soundboard
+                    </p>
+                </div>
+
+                <div class = "retro silkscreen container middle-horizontal" style = "width: 100%;">
+                    <p>
+                        Found in: <a href = "https://github.com/charlie-0001/Bees-Soundboard"> this Github repo! </a> 
+                    </p>
+                </div>
+
+                <div class = "retro container no-margin">
+                    <!-- <img src = "images/keyboard_clicks_background.ico" alt = "Keyboard Clicks icon"> -->
+                    <p class = "middle-horizontal silkscreen"> No icon present yet.</p>
+                </div>
+            </div>
         </div>
     </div>
 </body>
+
+
+</html>
