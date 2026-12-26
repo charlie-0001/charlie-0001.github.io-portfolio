@@ -81,6 +81,10 @@ html::-webkit-scrollbar {
     -webkit-text-stroke: 1px #007f04;
 }
 
+.underline {
+    text-decoration: underline;
+}
+
 /* displays */
 .flex {
     display: flex;
@@ -174,6 +178,12 @@ html::-webkit-scrollbar {
     animation: right-scroll 5s linear infinite;
 }
 
+/* general */
+.project-card-text {
+    flex: 1 1 0;
+    text-align: left;
+}
+
 /* navigation bar */
 .nav-bar {
     width: 100%;
@@ -189,17 +199,27 @@ html::-webkit-scrollbar {
 
 .nav-group-right {
     margin-left: auto;
-    align-self: flex-start;
+    justify-content: center;
 }
 
 .nav-button-square {
     width: 34px;
     height: 34px;
     padding: 0;
+    margin: 5px;
     line-height: 1;
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+/* body stuff */
+.page-shell {
+    width: 90%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
 /* overrides */
@@ -216,4 +236,9 @@ html::-webkit-scrollbar {
     border: 2px solid;
     border-color: #ffffff #000000 #000000 #ffffff;
     box-shadow: inset 1px 1px 0 #ffffff, 1px 1px 0 #000000;
+}
+
+.project-card-text ol, .project-card-text ul {
+    margin: 6px 0 0 24px;
+    padding: 0;
 }
