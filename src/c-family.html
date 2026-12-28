@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang = "en">
+
+
+<head>
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+    <title>Charlie's Portfolio</title>
+
+    <!-- linking stuff -->
+    <link rel = "stylesheet" href = "style.css">
+    <link rel = "preconnect" href = "https://fonts.googleapis.com">
+    <link rel = "preconnect" href = "https://fonts.gstatic.com" crossorigin>
+    <link rel = "stylesheet" href = "https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap">
+    <script src = "../scripts/cPageScript.js" defer></script>
+</head>
+
+
+<body class = "c-background">
+    <div class = "page-shell">
+        <div class = "flex-row nav-bar" style = "gap: 12px;">
+            <!-- left -->
+            <div class = "retro container no-margin no-padding nav-group">
+                <div class = "retro silkscreen mini-container"> <a href = "index.html"> Home </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "luau.html"> Luau </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "c-family.html"> C </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "modelling.html"> Engineering </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "websites.html"> Websites </a> </div>
+            </div>
+
+            <!-- right -->
+            <div class = "retro container no-margin no-padding nav-group nav-group-right">
+                <div class = "retro silkscreen mini-container nav-button-square"> - </div>
+                <div class = "retro silkscreen mini-container nav-button-square"> □ </div>
+                <div class = "retro silkscreen mini-container nav-button-square"> X </div>
+            </div>
+        </div>
+
+        <!-- title -->
+        <div class = "retro silkscreen middle-horizontal title container green-outline" style = "width: 100%; margin: 0;">
+            <p>
+                < ☆ • C-FAMILY PROJECTS • ☆ >
+            </p>
+        </div>
+
+        <!-- project row -->
+        <div class = "flex-row" style = "width: 100%; gap: 20px;">
+            <div class = "flex-column" style = "align-items: center; flex: 0 0 auto; justify-content: flex-start;">
+                <div class = "retro silkscreen container heading green-outline no-margin">
+                    <p>
+                        Keyboard Clicks
+                    </p>
+                </div>
+
+                <div class = "retro silkscreen container" style = "width: 100%;">
+                    <p class = "middle-horizontal">
+                        Found in: <a href = "https://github.com/charlie-0001/KeyboardClicks"> this Github repo! </a> 
+                    </p>
+                </div>
+
+                <div class = "retro container" style = "margin-bottom: 0px; margin-top: 0px;">
+                    <img src = "../images/keyboard_clicks_background.ico">
+                </div>
+
+                <div class = "retro flex container fit" style = "margin-bottom: 0px;">
+                    <img src = "../images/keyboard_clicks_usage.png" style = "width: 150px; height: auto; display: block;">
+                </div>
+            </div>
+
+            <div class = "retro silkscreen container no-margin project-card-text" data-project = "keyboard-clicks">
+                <div class = "retro silkscreen container no-margin horizontal-gradient-green" style = "padding: 7px; margin-bottom: 20px;">
+                    <button type = "button" class = "mini-container retro silkscreen fit no-margin tab-btn is-active" data-tab = "goals"> Goals </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit no-margin tab-btn" data-tab = "challenges"> Challenges </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit no-margin tab-btn" data-tab = "evaluation"> Evaluation </button>
+                </div>
+            
+                <div class = "tab-content" data-tab-content>
+                    <div data-panel = "goals">
+                        <p> <span class = "underline"> Goals: </span> </p>
+                        <ol>
+                            <li> Better my understanding in C/C++ </li>
+                            <li> Learn how to use the miniaudio library </li>
+                            <li> Learn how to use low level windows APIs </li>
+                        </ol>
+                    </div>
+            
+                    <div data-panel = "challenges" hidden>
+                        <p class = "underline"> Challenges: </p>
+                        <ul>
+                            <li>
+                                The biggest hurdle in the creation of this project was learning how to use the windows system tray API to
+                                make the program interactable. In specific, the ambiguous nature of how windows names variables and
+                                class / struct attributes makes the code difficult to read and understand, so falling back to a guide for
+                                help was common throughout the entire project.
+                            </li>
+
+                            <li>
+                                The second biggest hurdle in this project was learning how to use the miniaudio library to output sounds.
+                                This process was significantly easier to learn and handle as the miniaudio library uses good naming conventions,
+                                is easy to use (simple and intuitive init functions and error catching), and is overall more up to date
+                                than the old windows APIs.
+                            </li>
+                        </ul>
+                    </div>
+            
+                    <div data-panel = "evaluation" hidden>
+                        <p class = "underline"> Evaluation: </p>
+                        <ul>
+                            <li>
+                                The project turned out exactly how I envisioned it to be and more. The idea was originally conceived to make coding
+                                a more satisfying process by hearing my own set keyboard sounds, but it also expanded into a piece of software
+                                I could use to have a laugh with my friends by adding in silly sound effects.
+                            </li>
+                            
+                            <li>
+                                I learned a lot from this project and garnered basic experience on how to handle audio output and user input
+                                in a low level fashion. The experience I gained using the miniaudio library would prove to become useful in
+                                later projects, and it also taught me other necessary terminal commands, for example the process of adding
+                                an image to an executable file and statically linking libraries so code could compile on other people's devices.
+                            </li>
+
+                            <li>
+                                Despite the successes present in this project, there are a failures. I still don't fully understand some of the
+                                Windows API keywords and class / struct attributes such as LCALLBACK, HWND, and LRESULT. For this reason, I can't
+                                fluently use the windows library to create a system tray application immediately, but with some help and use
+                                of the knowledge I gained from this project it is trivialized.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- project row -->
+        <div class = "flex-row" style = "width: 100%; gap: 20px;">
+            <div class = "retro silkscreen container no-margin project-card-text" data-project = "Bee's Soundboard">
+                <div class = "retro silkscreen container no-margin horizontal-gradient-green" style = "padding: 7px; margin-bottom: 20px;">
+                    <button type = "button" class = "mini-container retro silkscreen fit no-margin tab-btn is-active" data-tab = "goals"> Goals </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit no-margin tab-btn" data-tab = "challenges"> Challenges </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit no-margin tab-btn" data-tab = "evaluation"> Evaluation </button>
+                </div>
+
+                <div class = "tab-content" data-tab-content>
+                    <div data-panel = "goals">
+                        <p> <span class = "underline"> Goals: </span> </p>
+                        <ol>
+                            <li> Better my understanding in C/C++ </li>
+                            <li> Bolster my knowledge how to implement a multi-file structure into C/C++ projects </li>
+                            <li> Create a window using any library to act as an interface for soundboard usage </li>
+                        </ol>
+                    </div>
+            
+                    <div data-panel = "challenges" hidden>
+                        <p class = "underline"> Challenges: </p>
+                        <ul>
+                            <li>
+                                The hardest part of making the soundboard was the multi-file class system I built, which relied heavily on headers and 
+                                forced me to learn CMake. I used guides for the overall CMake framework, though it's still something I have limited experience 
+                                with. The confusing structure and boilerplate made adding even simple functions and classes a chore.
+                            </li>
+        
+                            <li>
+                                Another challenge was managing #include statements and library clashes, a common C/C++ issue (newer C++ added imports, 
+                                though I'm not familiar enough with them to use them). Because it wasn't always obvious when clashes were happening, 
+                                I wasted a lot of time debugging before eventually learning to #define certain keywords and split files apart to avoid them.
+                            </li>
+        
+                            <li>
+                                Learning Raylib was tough too, though much more manageable thanks to my experience with MonoGame, PyGame, and Roblox Studio. 
+                                The issue wasn't figuring out Raylib's functions, but writing them in proper C++ style. An example of a failure point would be 
+                                like initially using () for the Rectangle constructor when it's supposed to be {}.
+                            </li>
+                        </ul>
+                    </div>
+            
+                    <div data-panel = "evaluation" hidden>
+                        <p class = "underline"> Evaluation: </p>
+                        <ul>
+                            <li>
+                                The project turned out as I wanted, though I'm disappointed in a lot of the underlying code. The structure could have used
+                                better abstractions to make it more maintainable and expandable. Part of that comes from skipping the pre-existing RAYGUI 
+                                library, which would have saved me from writing many of my container classes and positioning functions. I thought building them
+                                from scratch would make me a better programmer, and it did, but at the cost of a worse product. Still, it works well and does 
+                                what I envisioned.
+                            </li>
+        
+                            <li>
+                                My understanding of miniaudio grew a lot here. I can now comfortably use it to send and receive data across input and output channels.
+                                The project also taught me how to better structure C/C++ codebases, which will help me stay organized and efficient on future projects.
+                            </li>
+        
+                            <li>
+                                Moving forward, I want to be smarter about how I approach problems and structure my projects. Skipping RAYGUI was a big mistake 
+                                and I spent a lot of time reinventing the wheel when I could have been making progress elsewhere. Certain features, like the 
+                                text-wrapping function for the dropdown UI, were also weak points. I don't fully understand how it works and I had to rely on external 
+                                help to get it functioning properly.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class = "flex-column" style = "align-items: center; flex: 0 0 auto; justify-content: flex-start;">
+                <div class = "retro silkscreen container heading green-outline no-margin">
+                    <p>
+                        Bee's Soundboard
+                    </p>
+                </div>
+
+                <div class = "retro silkscreen container middle-horizontal" style = "width: 100%;">
+                    <p>
+                        Found in: <a href = "https://github.com/charlie-0001/Bees-Soundboard"> this Github repo! </a> 
+                    </p>
+                </div>
+
+                <div class = "retro container no-margin">
+                    <!-- <img src = "../images/keyboard_clicks_background.ico"> -->
+                    <p class = "middle-horizontal silkscreen"> No images yet.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- project row -->
+        <div class = "flex-row" style = "width: 100%; gap: 20px;">
+            <div class = "flex-column" style = "align-items: center; flex: 0 0 auto; justify-content: flex-start;">
+                <div class = "retro silkscreen container heading green-outline no-margin">
+                    <p>
+                        C# Calculator Console App
+                    </p>
+                </div>
+
+                <div class = "retro silkscreen container middle-horizontal" style = "width: 100%;">
+                    <p>
+                        Found in: <a href = "https://github.com/charlie-0001/simpleCalculator"> this Github repo! </a> 
+                    </p>
+                </div>
+
+                <div class = "retro container no-margin fit">
+                    <img src = "../images/cs_calculator_usage.png" style = "width: 450px; height: auto; display: block;">
+                </div>
+            </div>
+
+            <div class = "retro silkscreen container no-margin project-card-text" data-project = "C# calculator">
+                <div class = "retro silkscreen container no-margin horizontal-gradient-green" style = "padding: 7px; margin-bottom: 20px;">
+                    <button type = "button" class = "mini-container retro silkscreen fit no-margin tab-btn is-active" data-tab = "goals"> Goals </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit no-margin tab-btn" data-tab = "challenges"> Challenges </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit no-margin tab-btn" data-tab = "evaluation"> Evaluation </button>
+                </div>
+
+                <div class = "tab-content" data-tab-content>
+                    <div data-panel = "goals">
+                        <p> <span class = "underline"> Goals: </span> </p>
+                        <ol>
+                            <li> Better my understanding of C# and the differences it has in comparison to C/C++ </li>
+                            <li> Learn the basics on how to make a high level calculator and the programming concepts within </li>
+                            <li> Get used to C#'s syntax </li>
+                            <li> Learn how to use C#'s massive list of keywords (get, set, protected, internal, etc) </li>
+                        </ol>
+                    </div>
+            
+                    <div data-panel = "challenges" hidden>
+                        <p class = "underline"> Challenges: </p>
+                        <ul>
+                            <li>
+                                The greatest challenge when making this calculator was learning new concepts and data structures to create an effective
+                                calculator. This app was a lot more complicated than other calculator apps I've created for languages like
+                                Python, and it makes me realize how much effort was put into real math tools like Desmos. It uses a few complex concepts
+                                such as lexing / tokenization, precedence, and polymorphism which were difficult to wrap my head around originally.
+                            </li>
+
+                            <li>
+                                Another challenge was getting used to the statically typed nature of the language. Under the bulk of the creation time
+                                of this repository, the only languages I had used were Lua and Python, so remembering to add data types and getting the compiler
+                                to compile code was a hassle.
+                            </li>
+                        </ul>
+                    </div>
+            
+                    <div data-panel = "evaluation" hidden>
+                        <p class = "underline"> Evaluation: </p>
+                        <ul>
+                            <li>
+                                Now that the lifetime of the project has ended, I believe it exceeded my original expectations and works as well as I want it to.
+                                Originally, I was going to create a calculator with a lot of if statements, but my friend helped me figure out how to implement more
+                                advanced tactics to create something better.
+                            </li>
+        
+                            <li>
+                                From this project I learned mainly about tokenization but also a lot about the C# language and statically typed languages in general.
+                                My experience coding in this language started my obsession with other C/C++ projects in the future, and I'm happy I got around to doing this
+                                as well as grateful my friend could teach me these concepts in such an intuitive way.
+                            </li>
+        
+                            <li>
+                                One aspect I could improve on is the visuals the project has. It is a console app so its simply a plain black background. I could use UI libraries
+                                to improve user experience. Additionally, the calculator only features 4 operations (+, -, *, and /) when I could add trigonometric functions, powers,
+                                or logs.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+
+</html>
