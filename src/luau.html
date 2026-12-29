@@ -12,6 +12,7 @@
     <link rel = "preconnect" href = "https://fonts.googleapis.com">
     <link rel = "preconnect" href = "https://fonts.gstatic.com" crossorigin>
     <link rel = "stylesheet" href = "https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap">
+    <script src = "scripts/script.js" defer></script>
 </head>
 
 
@@ -23,12 +24,13 @@
                 <div class = "retro silkscreen mini-container"> <a href = "index.html"> Home </a> </div>
                 <div class = "retro silkscreen mini-container"> <a href = "luau.html"> Luau </a> </div>
                 <div class = "retro silkscreen mini-container"> <a href = "c-family.html"> C </a> </div>
-                <div class = "retro silkscreen mini-container"> <a href = "modelling.html"> Engineering </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "stem_racing.html"> Engineering </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "python.html"> Python </a> </div>
                 <div class = "retro silkscreen mini-container"> <a href = "websites.html"> Websites </a> </div>
             </div>
 
             <!-- right -->
-            <div class = "retro container no-margin no-padding nav-group nav-group-right">
+            <div class = "retro container no-padding nav-group nav-group-right">
                 <div class = "retro silkscreen mini-container nav-button-square"> - </div>
                 <div class = "retro silkscreen mini-container nav-button-square"> □ </div>
                 <div class = "retro silkscreen mini-container nav-button-square"> X </div>
@@ -36,107 +38,402 @@
         </div>
 
         <!-- title -->
-        <div class = "retro silkscreen middle-horizontal title container red-outline" style = "width: 100%; margin: 0;">
+        <div class = "retro silkscreen middle-horizontal title container red-outline" style = "width: 100%;">
             <p>
                 < ⟐ LUA / LUAU ⟐ >
             </p>
         </div>
 
-        <div class = "flex-row" style = "gap: 20px;">
-            <div class = "retro flex silkscreen container heading red-outline no-margin" style = "align-items: center;">
+        <div class = "flex-row">
+            <div class = "retro flex silkscreen container heading red-outline" style = "align-items: center;">
                 <p>
                     < OVERVIEW >
                 </p>
             </div>
         
-            <div class = "retro silkscreen container no-margin project-card-text">
+            <div class = "retro silkscreen container project-card-text">
                 <p>
-                    I started playing Roblox when I was 7 and used Roblox Studio to create a fan-made map for a game called "Tower
-                    Battles". This eventually led me to begin my coding and modelling journey, which started all from Roblox Studio.
+                    When I was 9 I used Roblox Studio to create a fan-made map for a game called "Tower Battles". 
+                    This eventually led me to begin my coding and modelling journey, which started all from Roblox Studio.
                     Here, I'll show of some of my most significant creations and contributions.
                 </p>
             </div>
         </div>
 
-        <div class = "retro silkscreen container heading red-outline fit middle-horizontal" style = "align-self: center; margin: 0;">
+        <div class = "retro silkscreen container heading red-outline fit middle-horizontal" style = "align-self: center;">
             <p>
                 < TIMELINE >
             </p>
         </div>
 
-        <!-- timeline entry 1 -->
-        <div class = "flex-row timeline-row">
-            <div class = "retro timeline-img-box">
-                <img src = "../images/wall_sim.png" class = "timeline-img">
+        <!-- timeline -->
+        <div class = "retro silkscreen container project-card-text" data-project = "luau-timeline">
+            <div class = "retro silkscreen container horizontal-gradient-red" style = "padding: 7px;">
+                <button type = "button" class = "mini-container retro silkscreen fit tab-btn is-active" data-tab = "2019"> 2019 </button>
+                <button type = "button" class = "mini-container retro silkscreen fit tab-btn" data-tab = "2023"> 2023 </button>
+                <button type = "button" class = "mini-container retro silkscreen fit tab-btn" data-tab = "2025"> 2025 </button>
+                <button type = "button" class = "mini-container retro silkscreen fit tab-btn" data-tab = "2026"> 2026 </button>
             </div>
 
-            <div class = "retro silkscreen container timeline-card">
-                <div class = "flex-column">
-                    <div class = "retro silkscreen mini-container fit" style = "margin-bottom: 12px;">
-                        <p> 2019. </p>
+            <div class = "tab-content" data-tab-content>
+                <div data-panel = "2019">
+                    <div class = "flex-row timeline-row">
+                        <div class = "retro timeline-img-box">
+                            <img src = "../images/wall_sim.png" class = "timeline-img">
+                        </div>
+
+                        <div class = "retro silkscreen container timeline-card">
+                            <div class = "flex-column" style = "gap: 6px;">
+                                <div class = "retro silkscreen mini-container fit">
+                                    <p> 2019. </p>
+                                </div>
+
+                                <p>
+                                    This was my first Roblox game I put a lot of time into. I built it a lot in 4th grade during online school and
+                                    it taught me the basics of the game engine. My next project wouldn't be for a while, but this one opened the
+                                    door for me to continue years later.
+                                </p>
+                            </div>
+                        </div>
                     </div>
-    
-                    <p>
-                        This was my first Roblox game I put a lot of time into. I built it a lot in 4th grade during online school and
-                        it taught me the basics of the game engine. My next project wouldn't be for a while, but this one opened the 
-                        door for me to continue years later.
-                    </p>
+                </div>
+
+                <div data-panel = "2023" hidden>
+                    <div class = "flex-row timeline-row">
+                        <div class = "retro timeline-img-box">
+                            <img src = "../images/toafd_ultra_classic.png" class = "timeline-img">
+                        </div>
+
+                        <div class = "retro silkscreen container timeline-card">
+                            <div class = "flex-column" style = "gap: 6px;">
+                                <div class = "retro silkscreen mini-container fit">
+                                    <p> 2023. </p>
+                                </div>
+
+                                <p>
+                                    In middle school, I began to take game development seriously. I created my first real platformer for a game on Roblox called
+                                    Eternal's Towers of Hell. It would go on to fail the submission process, but it only made me more motivated to create better
+                                    platformers.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-panel = "2025" hidden>
+                    <div class = "flex-row timeline-row">
+                        <div class = "retro timeline-img-box">
+                            <img src = "../images/soccrs.png" class = "timeline-img">
+                        </div>
+
+                        <div class = "retro silkscreen container timeline-card">
+                            <div class = "flex-column" style = "gap: 6px;">
+                                <div class = "retro silkscreen mini-container fit">
+                                    <p> 2025. </p>
+                                </div>
+
+                                <p>
+                                    Since 2023, I consistently kept building Roblox platformers until my creations were among the best in our community.
+                                    My creations were respected, well-liked, and featured in games with small followings such as "Community Top Towers".
+                                    Additionally, I started to use Blender to compliment my builds.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-panel = "2026" hidden>
+                    <div class = "flex-row timeline-row">
+                        <div class = "retro timeline-img-box">
+                            <img src = "../images/the_ocean.png" class = "timeline-img">
+                        </div>
+
+                        <div class = "retro silkscreen container timeline-card">
+                            <div class = "flex-column" style = "gap: 6px;">
+                                <div class = "retro silkscreen mini-container fit">
+                                    <p> 2026. </p>
+                                </div>
+
+                                <p>
+                                    I began to write code regularly for my games instead of relying on code from others. I could confidently write
+                                    a codebase for singeplayer platformer games myself and it helped me develop my style as a creator. My blender skills
+                                    weren't being left out either, and I could use it to make my games less laggy while still looking good.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <div class = "middle-horizontal">
-            <img src = "../images/arrow.png" style = " width: 5%; transform: rotate(180deg);">
-        </div>
+        <div class = "flex-row" style = "width: 100%; align-items: stretch;">
+            <div class = "flex-column" style = "align-items: center; flex: 0 0 auto; justify-content: flex-start;">
+                <div class = "retro silkscreen container heading red-outline" style = "width: 100%; text-align: center;">
+                    <p>
+                        (Tower of) The Ocean
+                    </p>
+                </div>
 
-        <!-- timeline entry 2 -->
-        <div class = "flex-row timeline-row">
-            <div class = "retro timeline-img-box">
-                <img src = "../images/toafd_ultra_classic.png" class = "timeline-img">
-            </div>
-
-            <div class = "retro silkscreen container timeline-card">
-                <div class = "flex-column">
-                    <div class = "retro silkscreen mini-container fit" style = "margin-bottom: 12px;">
-                        <p> 2023. </p>
+                <div class = "flex-row">
+                    <div class = "retro silkscreen mini-container" style = "text-align: center;">
+                        <a href = "https://www.roblox.com/games/117134784864489/The-Ocean"> Game link </a>
                     </div>
     
-                    <p>
-                        In middle school, I began to take game development seriously. I created my first real platformer for a game on Roblox called
-                        Eternal's Towers of Hell. It would go on to fail the submission process, but it only made me more motivated to create better
-                        platformers.
-                    </p>
+                    <div class = "retro silkscreen mini-container" style = "text-align: center;">
+                        <a href = "https://youtu.be/ZOUcIAwYmys"> Video </a>
+                    </div>
+                </div>
+
+                <div class = "retro container">
+                    <img src = "../images/the_ocean_2.png" style = "width: 450px;">
+                </div>
+            </div>
+
+            <div class = "retro silkscreen container project-card-text" data-project = "The Ocean">
+                <div class = "retro silkscreen container horizontal-gradient-red" style = "padding: 7px;">
+                    <button type = "button" class = "mini-container retro silkscreen fit tab-btn is-active" data-tab = "goals"> Goals </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit tab-btn" data-tab = "challenges"> Challenges </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit tab-btn" data-tab = "evaluation"> Evaluation </button>
+                </div>
+
+                <div class = "tab-content" data-tab-content>
+                    <div data-panel = "goals">
+                        <p> <span class = "underline"> Goals: </span> </p>
+                        <ol>
+                            <li> Gain an advanced understanded of client-sided behavior in scripts on Roblox </li>
+                            <li> Use Blender and Roblox modelling skills to create something visually engaging </li>
+                            <li> Create a bug-free experience </li>
+                            <li> Create a game that runs well on most mid-end to high-end devices </li>
+                            <li> Create an engaging platformer </li>
+                            <li> Create a game with breathtaking lighting </li>
+                        </ol>
+                    </div>
+
+                    <div data-panel = "challenges" hidden>
+                        <p class = "underline"> Challenges: </p>
+                        <ul>
+                            <li>
+                                Client-sided behavior and learning the difference between client and server was an extraordinary challenge. As this is one
+                                of the first coding projects I've taken on in Roblox, my understanding of these concepts was very limited and it required me to rescript
+                                the entire codebase several times.
+                            </li>
+
+                            <li>
+                                Learning the niches behind Roblox's game engine and platforming system was extremely unintuitive and time-wasting. There were
+                                many hiccups in the development process where something worked in theory but required an extremely niche solution to overcome.
+                                An example of this was making players move downwards on trusses as the trusses also move down, and the unintuitive solution
+                                was to make the truss massless.
+                            </li>
+
+                            <li>
+                                Optimization, specifically among Blender models and particles, was difficult. Every model had to be created with their triangle count in mind,
+                                and I had to use meshes in moderation as to not make the game's triangle count too high. Additionally, particle emitters were used sparesely with
+                                low emit rates and long lifespans to save processing power.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div data-panel = "evaluation" hidden>
+                        <p class = "underline"> Evaluation: </p>
+                        <ul>
+                            <li>
+                                This project is what I believe to be my most objectively good creation on Roblox. It hits all the marks in terms of creativity, gameplay,
+                                and design. Not only that, but the development time was extremely short, only taking 2-3 months to finish, which is usually an area
+                                I accel in. I'm very proud of how well I did and the general outlook and feedback has been great. Additionally, for the first time ever
+                                creating a real Roblox game with scripts made by myself, I did great as there were no memory leaks, memory useage was low overall, and the
+                                scripts didn't significantly burn CPU processing power.
+                            </li>
+
+                            <li>
+                                From this project I learned how to create an effective codebase in luau and I learned a lot more about the niches in Roblox's game engine.
+                                I learned a lot more about Roblox's lighting properties too, and I believe that with this I created something truly unique. Lastly, I
+                                learned more about Roblox's rendering process and what causes lag in games.
+                            </li>
+
+                            <li>
+                                In the future I want to create projects with even better gameplay and indication. I believe a weak point was definitely indication, and
+                                if I could redo the project I would make the gameplay with better route progression in mind.
+                            </li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <div class = "middle-horizontal">
-            <img src = "../images/arrow.png" style = " width: 5%; transform: rotate(180deg);">
-        </div>
+        <!-- project row -->
+        <div class = "flex-row" style = "width: 100%; align-items: stretch;">
+            <div class = "flex-column" style = "align-items: center; flex: 0 0 auto; justify-content: flex-start;">
+                <div class = "retro silkscreen container heading red-outline" style = "width: 100%; text-align: center;">
+                    <p>
+                        (Tower of) Sunrise <!-- <span style = "font-size: small;"> currently working on it </span> -->
+                    </p>
+                </div>
 
-        <!-- timeline entry 3 -->
-        <div class = "flex-row timeline-row">
-            <div class = "retro timeline-img-box">
-                <img src = "../images/soccrs.png" class = "timeline-img">
-            </div>
+                <div class = "flex-row">
+                    <div class = "retro silkscreen mini-container" style = "text-align: center;">
+                        <a href = "https://github.com/charlie-0001/Sunrise"> Github repo </a>
+                    </div>
 
-            <div class = "retro silkscreen container timeline-card">
-                <div class = "flex-column">
-                    <div class = "retro silkscreen mini-container fit" style = "margin-bottom: 12px;">
-                        <p> 2025. </p>
+                    <div class = "retro silkscreen mini-container" style = "text-align: center;">
+                        <a href = "https://www.roblox.com/games/88841654506316/Sunrise"> Game link </a>
                     </div>
     
-                    <p>
-                        Since 2023, I consistently kept building Roblox platformers until my creations were among the best in our community.
-                        My creations were respected, well-liked, and featured in games with small followings such as "Community Top Towers".
-                        Additionally, I started to use Blender to compliment my builds.
-                    </p>
+                    <div class = "retro silkscreen mini-container" style = "text-align: center;">
+                        <p> WIP! </p>
+                        <!-- <a href = ""> Video </a> -->
+                    </div>
+                </div>
+
+                <div class = "retro container">
+                    <img src = "../images/sunrise.png" style = "width: 450px;">
+                </div>
+            </div>
+
+            <div class = "retro silkscreen container project-card-text" data-project = "The Ocean">
+                <div class = "retro silkscreen container horizontal-gradient-red" style = "padding: 7px;">
+                    <button type = "button" class = "mini-container retro silkscreen fit tab-btn is-active" data-tab = "goals"> Goals </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit tab-btn" data-tab = "challenges"> Challenges </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit tab-btn" data-tab = "evaluation"> Evaluation </button>
+                </div>
+
+                <div class = "tab-content" data-tab-content>
+                    <div data-panel = "goals">
+                        <p> <span class = "underline"> Goals: </span> </p>
+                        <ol>
+                            <li> Refine my production of a proper Roblox codebase for platformer obbys </li>
+                            <li> Learn how to use Rojo to professionally write and publish code for Roblox </li>
+                            <li> Learn how to create an audio visualizer and incorporate more advanced auditory features </li>
+                            <li> Create a bug-free experience </li>
+                            <li> Create a game that runs well on most mid-end to high-end devices </li>
+                            <li> Create an engaging platformer </li>
+                            <li> Create a visually outstanding experience </li>
+                        </ol>
+                    </div>
+
+                    <div data-panel = "challenges" hidden>
+                        <p class = "underline"> Challenges: </p>
+                        <ul>
+                            <li>
+                                The biggest challenge to overcome was the platforming logic behind mechanics such as wall bounces and flip parts. I had to reimagine
+                                how objects were pointed in space and do math with that logic. It felt similar to a lot of linear algebra I have dealt with in my 
+                                Python projects.
+                            </li>
+
+                            <li>
+                                Expanding and maintaining the codebase has been a hurdle. It takes a lot of effort to write good code, but code that can be expanded on
+                                is another thing. Almost every script in the Github repo has been edited since its original completion to make the codebase more expandable.
+                            </li>
+
+                            <li>
+                                As the project is continued in the future, more challenges will appear.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div data-panel = "evaluation" hidden>
+                        <p class = "underline"> Evaluation: </p>
+                        <ul>
+                            <li>
+                                This project is currently WIP, but the code I've written right now is some of the best code I've written. I cannot make further judgements
+                                until I progress more.
+                            </li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <div class = "middle-horizontal">
-            <img src = "../images/arrow.png" style = " width: 5%; transform: rotate(180deg);">
+        <!-- project row -->
+        <div class = "flex-row" style = "width: 100%; align-items: stretch;">
+            <div class = "flex-column" style = "align-items: center; flex: 0 0 auto; justify-content: flex-start;">
+                <div class = "retro silkscreen container heading red-outline" style = "width: 100%; text-align: center;">
+                    <p style = "font-size: 25px;">
+                        Tower of A Foggy Demise
+                    </p>
+                </div>
+
+                <div class = "flex-row">
+                    <div class = "retro silkscreen mini-container" style = "text-align: center;">
+                        <a href = "https://www.roblox.com/games/88841654506316/Sunrise"> Game link </a>
+                    </div>
+    
+                    <div class = "retro silkscreen mini-container" style = "text-align: center;">
+                        <a href = "https://www.youtube.com/watch?v=B4jG4RNjG34"> Video </a>
+                    </div>
+                </div>
+
+                <div class = "retro container">
+                    <img src = "../images/toafd.png" style = "width: 450px;">
+                </div>
+            </div>
+
+            <div class = "retro silkscreen container project-card-text" data-project = "The Ocean">
+                <div class = "retro silkscreen container horizontal-gradient-red" style = "padding: 7px;">
+                    <button type = "button" class = "mini-container retro silkscreen fit tab-btn is-active" data-tab = "goals"> Goals </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit tab-btn" data-tab = "challenges"> Challenges </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit tab-btn" data-tab = "evaluation"> Evaluation </button>
+                </div>
+
+                <div class = "tab-content" data-tab-content>
+                    <div data-panel = "goals">
+                        <p> <span class = "underline"> Goals: </span> </p>
+                        <ol>
+                            <li> Use Blender to enhance my creations (this was my first time using Blender in a creation) </li>
+                            <li> Create my best ever platformer (at the time) </li>
+                            <li> Create a bug-free experience </li>
+                            <li> Create an engaging platformer </li>
+                            <li> Create a visually outstanding experience </li>
+                        </ol>
+                    </div>
+
+                    <div data-panel = "challenges" hidden>
+                        <p class = "underline"> Challenges: </p>
+                        <ul>
+                            <li>
+                                The scope of this project was extremely ambitious and something I couldn't have fully conceived when beginning it. In the production of this,
+                                the scope only became bigger, and the landscaping and models I needed to produce only increased. My ambition stemmed from the rejection of this 
+                                tower's previous version. I wanted to create something truly remarkable, and I believe succeeded, but by the end of it I was drained and other
+                                facets of my life were failing due to it.
+                            </li>
+
+                            <li>
+                                Learning Blender for the first time was difficult and I tried my best to incorporate polished 3D models. It was hard learning the strange set of keybinds
+                                they use and I would oftentimes struggle with topology and how to properly optimize meshes.
+                            </li>
+
+                            <li>
+                                Balancing the platformer to be consistent difficulty was a big challenge for me. Originally I envision the platformer to be significantly easier,
+                                but as I got better at Roblox platforming I kept making the game harder. This made it so the beginning was significantly easier than the end, and 
+                                buffing/nerfing the gameplay again made some jumps feel disingenuous or out of place. My lack of playtesters didn't help either, and I hope 
+                                there aren't too many difficulty spikes.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div data-panel = "evaluation" hidden>
+                        <p class = "underline"> Evaluation: </p>
+                        <ul>
+                            <li>
+                                The process of making this tower was long and arduous, but also extremely rewarding. I hope my passion has shown throughout the product, as although 
+                                I don't think its my best creation, its definitely my proudest one. I spent years making this project from 2023 - 2026 and its so satisfying to
+                                see it finally come to fruition and gain any sort of attention.
+                            </li>
+
+                            <li>
+                                This project really excelled my skills as a Roblox builder and gave me a lot of experience using Blender. It enabled me to start creating basic
+                                renders for other projects, such as STEM Racing, down the line. I love the way my meshes came out and using them in later projects is something I
+                                look forward to.
+                            </li>
+
+                            <li>
+                                If I had to do this again, I would make it easier. I feel like Roblox platformers that are this hard are objectively of worse quality because they can
+                                feel unfair or frustrating. Despite that, I still feel like its one of the better ones of this difficulty. Additionally, I believe its clear that some
+                                parts are lower quality than others, and I would try to give equal thought to everything.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 </body>
