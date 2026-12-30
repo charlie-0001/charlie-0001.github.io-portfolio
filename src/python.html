@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang = "en">
+
+
+<head>
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
+    <title> Charlie's Portfolio </title>
+
+    <!-- linking stuff -->
+    <link rel = "stylesheet" href = "style.css">
+    <link rel = "preconnect" href = "https://fonts.googleapis.com">
+    <link rel = "preconnect" href = "https://fonts.gstatic.com" crossorigin>
+    <link rel = "stylesheet" href = "https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap">
+    <script src = "scripts/script.js" defer></script>
+</head>
+
+
+<body class = "python-background">
+    <div class = "page-shell">
+        <div class = "flex-row nav-bar" style = "gap: 12px;">
+            <!-- left -->
+            <div class = "retro container no-margin no-padding nav-group">
+                <div class = "retro silkscreen mini-container"> <a href = "index.html"> Home </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "luau.html"> Luau </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "c-family.html"> C </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "stem_racing.html"> Engineering </a> </div>
+                <div class = "retro silkscreen mini-container"> <a href = "python.html"> Python </a> </div>
+            </div>
+
+            <!-- right -->
+            <div class = "retro container no-margin no-padding nav-group nav-group-right">
+                <div class = "retro silkscreen mini-container nav-button-square"> - </div>
+                <div class = "retro silkscreen mini-container nav-button-square"> □ </div>
+                <div class = "retro silkscreen mini-container nav-button-square"> X </div>
+            </div>
+        </div>
+
+        <!-- title -->
+        <div class = "retro silkscreen middle-horizontal title container yellow-outline" style = "width: 100%; margin: 0;">
+            <p>
+                < • PYTHON • >
+            </p>
+        </div>
+
+        <div class = "flex-row" style = "width: 100%;">
+            <div class = "flex-column" style = "align-items: center; flex: 0 0 auto; justify-content: flex-start;">
+                <div class = "retro silkscreen container heading yellow-outline">
+                    <p>
+                        Binary Black Holes
+                    </p>
+                </div>
+
+                <div class = "retro silkscreen container" style = "width: 100%;">
+                    <p class = "middle-horizontal">
+                        Found in: <a href = "https://github.com/charlie-0001/binary_black_holes"> this Github repo! </a> 
+                    </p>
+                </div>
+
+                <div class = "retro silkscreen container" style = "width: 100%;">
+                    <p class = "middle-horizontal">
+                        More info on: <a href = "https://binaryblackholes.netlify.app/"> this website! </a> 
+                    </p>
+                </div>
+            </div>
+
+            <div class = "retro flex container middle-horizontal" style = "flex: 1 1 0;">
+                <video autoplay muted loop playsinline controls style = "width: 100%; max-height: 360px; height: auto;">
+                    <source src = "../videos/2d_sim.mp4" type = "video/mp4">
+                    Your browser doesn't support the video tag.
+                </video>
+            </div>
+
+            <div class = "retro flex container" style = "flex: 1 1 0;">
+                <video autoplay muted loop playsinline controls style = "width: 100%; max-height: 360px; height: auto;">
+                    <source src = "../videos/3d_sim.mp4" type = "video/mp4">
+                    Your browser doesn't support the video tag.
+                </video>
+            </div>
+        </div>
+        
+        <div class = "flex-row">
+            <div class = "retro silkscreen container project-card-text" data-project = "pygame-shooter">
+                <div class = "retro silkscreen container horizontal-gradient-yellow" style = "padding: 7px;">
+                    <button type = "button" class = "mini-container retro silkscreen fit tab-btn is-active" data-tab = "goals"> Goals </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit tab-btn" data-tab = "challenges"> Challenges </button>
+                    <button type = "button" class = "mini-container retro silkscreen fit tab-btn" data-tab = "evaluation"> Evaluation </button>
+                </div>
+            
+                <div class = "tab-content" data-tab-content>
+                    <div data-panel = "goals">
+                        <p> <span class = "underline"> Goals: </span> </p>
+                        <ol>
+                            <li> Create my first ever program typed out by myself </li>
+                            <li> Create my first proper game from scratch using a game development library </li>
+                            <li> Learn object oriented programming </li>
+                            <li> Learn about basic game development concepts (render and update loop, entities, collision groups, keybinds, and movement) 
+                                at a low level and apply them in my code
+                            </li>
+                            <li> Learn how to implement a multi-file structure and create an organized project </li>
+                            <li> Learn how to use git </li>
+                        </ol>
+                        <p> I accomplished this with a Python tutor every weekend. </p>
+                    </div>
+            
+                    <div data-panel = "challenges" hidden>
+                        <p class = "underline"> Challenges: </p>
+                        <ul>
+                            <li>
+                                Learning the concepts described in the goals was difficult because it was my first time making a game just using a library.
+                            </li>
+
+                            <li>
+                                Git was still a concept I hadn't fully grasped yet, and this was a detriment to my Github in the future. I didn't know how to
+                                use Git in the terminal, and I would commit / push on the wrong accounts so my github graph wouldn't display all my work.
+                            </li>
+
+                            <li>
+                                The multi-file strucure, syntax, and styling of the code confused me as I had never seen a lot of the keywords or syntax before.
+                                This was my first project of this scale in Python, and it was difficult to wrap my head around these concepts, but my tutor helped
+                                me a lot.
+                            </li>
+                        </ul>
+                    </div>
+            
+                    <div data-panel = "evaluation" hidden>
+                        <p class = "underline"> Evaluation: </p>
+                        <ul>
+                            <li>
+                                Overall the project was a success but I wish I asked more questions to my tutor in order to learn more. Since I don't get tutored often,
+                                I was timid and shy so I would only speak up if I was completely lost. There were a lot of places where I could've asked questions and been 
+                                more proactive and I wish I had taken the chance to ask there rather than learning on my own later.
+                            </li>
+                            
+                            <li>
+                                I learned a lot about how object oriented programming worked. My experience using it in Python translated to every other project I
+                                worked on in the future, and when I began to learn C# and luau I would often compare their functions and keywords to Python which
+                                helped me learn them.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class = "flex-column">
+                <div class = "retro silkscreen container heading yellow-outline">
+                    <p>
+                        PyGame Shooter
+                    </p>
+                </div>
+
+                <div class = "retro silkscreen container" style = "width: 100%;">
+                    <p class = "middle-horizontal">
+                        Found in: <a href = "https://github.com/charlie-0001/PyGameShooter"> this Github repo! </a> 
+                    </p>
+                </div>
+
+                <div class = "retro container">
+                    <img src = "../images/pygame_shooter.png" style = "width: 450px;">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
