@@ -90,6 +90,10 @@ html::-webkit-scrollbar {
     -webkit-text-stroke: 1px #5b6ee1
 }
 
+.yellow-outline {
+    -webkit-text-stroke: 1px #fff981;
+}
+
 .underline {
     text-decoration: underline;
 }
@@ -171,6 +175,10 @@ html::-webkit-scrollbar {
     background: linear-gradient(to right, #5b6ee1, #a7a7a7);
 }
 
+.horizontal-gradient-yellow {
+    background: linear-gradient(to right, #fff981, #a7a7a7)
+}
+
 /* background stuff */
 .index-background {
     background-color: #1d0e3b;
@@ -209,6 +217,17 @@ html::-webkit-scrollbar {
 .engineering-background {
     background-color: #5b6ee1;
     background-image: url("../images/engineering_background.png");
+    background-size: 256px auto;
+    background-repeat: repeat;
+    background-attachment: fixed;
+    position: fixed;
+    inset: 0;
+    animation: right-scroll 5s linear infinite;
+}
+
+.python-background {
+    background-color: #fff981;
+    background-image: url("../images/python_background.png");
     background-size: 256px auto;
     background-repeat: repeat;
     background-attachment: fixed;
@@ -322,6 +341,10 @@ html::-webkit-scrollbar {
 
 .mini-container.pastel-blue-outline {
     -webkit-text-stroke: 0.5px #5b6ee1;
+}
+
+.mini-container.yellow-outline {
+    -webkit-text-stroke: 0.5px #fff981;
 }
 
 .mini-container.retro {
